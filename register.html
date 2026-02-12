@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register for Student Hub programming courses and access free resources for learning HTML, CSS, JavaScript, and Python.">
+    <meta name="keywords" content="student registration,programming courses registration,learn HTML,CSS,JavaScript,Python,free coding courses,student coding resources">
+    <title>Student Hub Registration | For Learning Programming</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Student Hub Registration For HTML, CSS, JavaScript, and Python</h1>
+    </header>
+    <main>
+        <p>Welcome to the Student Hub Registration page! Here, you can sign up for our free programming courses and gain access to a wealth of resources designed to help you learn HTML, CSS, JavaScript, and Python.</p>
+        <p>To register, please fill out the form below with your details:</p>
+        <form action="submit_registration.html" method="post">
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+            <input type="text" id="school" name="school" placeholder="School/College Name" required><br><br>
+            <input type="date" id="dob" name="dob" required><br><br>
+            <input type="text" id="grade" name="grade" placeholder="Grade/Year" required><br><br>
+            <input type="tel" id="phone" name="phone" placeholder="Phone Number" required><br><br>
+            <input type="password" id="password" name="password" placeholder="Create Password" required><br><br>
+            
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+            
+            <label for="course">Select Course:</label><br>
+            <select id="course" name="course" required>
+                <option value="html">HTML - The Structure of Web Pages</option>
+                <option value="css">CSS - Styling Web Pages</option>
+                <option value="javascript">JavaScript - Interactive Web Development</option>
+                <option value="python">Python - Programming for Beginners</option>
+            </select><br><br>
+            
+            <input type="submit" value="Register Now">
+        </form>
+        <p>After submitting the form, you will receive a confirmation email with further instructions on how to access your chosen course and resources.</p>
+        <p>If you have any questions or need assistance with the registration process, please feel free to contact us at <a href="contact.html">Contact Page</a>.</p>
+    </main>
+    <footer>
+        <p>&copy; 2024 Student Hub. All rights reserved.</p></footer>
+</body>
+</html>
